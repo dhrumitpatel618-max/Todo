@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List - Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="bg-watermark">Stay<br>in Rhythm</div>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>PlanDay</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="nav-btn active" data-tab="calendar">
+                    <span class="icon">📅</span> Calendar
+                </button>
+                <button class="nav-btn" data-tab="today">
+                    <span class="icon">📝</span> Task for Today
+                </button>
+                <button class="nav-btn" data-tab="weekly">
+                    <span class="icon">📊</span> Weekly Plan
+                </button>
+                <button class="nav-btn" data-tab="holidays">
+                    <span class="icon">🏖️</span> Personal Holidays
+                </button>
+                <button class="nav-btn" data-tab="pending">
+                    <span class="icon">⏳</span> Pending Topics
+                </button>
+                <button class="nav-btn" data-tab="exams">
+                    <span class="icon">🎓</span> College Exam Planning
+                </button>
+                <button class="nav-btn" data-tab="sleep">
+                    <span class="icon">😴</span> Sleep Cycle
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header with Date/Greeting -->
+            <header class="top-bar">
+                <h1 id="page-title">Calendar</h1>
+                <div class="current-date" id="header-date"></div>
+            </header>
+
+            <!-- Dynamic Views -->
+            <div id="view-container" class="view-container">
+                <!-- Views will be injected here by JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
